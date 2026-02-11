@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SentryThreadDemoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SentryThreadDemoApplication.class, args).close();
+		SpringApplication.run(SentryThreadDemoApplication.class, args);
 	}
 
 }
